@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "bootstrap": "^5.3.8",
-    "next": "^15.5.29",
+    "next": "^16.5.1",
     "next-sitemap": "^4.2.3",
     "react": "^19.2.1",
     "react-bootstrap": "^2.10.10",
